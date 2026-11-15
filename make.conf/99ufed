@@ -1,8 +1,8 @@
 USE="3d 7z 7za 7zip R X X509 a52 aac aacplus aacs aalib accessibility acpi
      action_modeswitch addc addns addressbook adns ads aio airplay akonadi
-     alembic all-sfx alsa alt-svc amdgpu amf amr amrenc amrnb amrwb amt
-     analitza andrea android androiddump andypro ao aom ap apng app
-     appindicator appstream aprs aptx archive ares argyllcms aribsub armadillo
+     alembic all-sfx alsa alt-svc amdgpu amr amrenc amrnb amrwb amt analitza
+     andrea android androiddump andypro ao aom ap apng app appindicator
+     appstream aprs aptx archive ares argyllcms aribsub armadillo
      artswrappersuid attica attrib audiofile audit aufs auto-hinter autoipd
      automount autotrace avahi avalon avif avx avx2 avx512bw avx512cd avx512dq
      avx512f avx512vbmi avx512vl barcode bash-completion bazaar bcache bcg729
