@@ -1,0 +1,2 @@
+# ppp-2.4.9 pppd.h typedefs bool, invalid in C23 (GCC 15 default)
+net-vpn/networkmanager-l2tp gnu17.conf
